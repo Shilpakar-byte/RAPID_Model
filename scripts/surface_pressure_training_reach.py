@@ -33,7 +33,7 @@ device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 print(f"Using device: {device}")
 
 class LSTMModel(nn.Module):
-    def __init__(self, input_size, hidden_size=50, num_layers=2, dropout=0.2):
+    def __init__(self, input_size, hidden_size=64, num_layers=2, dropout=0.2):
         super(LSTMModel, self).__init__()
         self.hidden_size = hidden_size
         self.num_layers = num_layers
