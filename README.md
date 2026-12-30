@@ -32,7 +32,7 @@ The project combines deep learning-based runoff prediction with physically based
 
 ## Requirements and Reproducibility
 
-Raw meteorological datasets, catchment boundaries, river-network inputs, and observed discharge data are not included.
+Raw meteorological datasets, river-network inputs are not included.
 
 Some scripts currently contain machine-specific file paths and require configuration changes before execution in another environment.
 
