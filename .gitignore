@@ -1,41 +1,30 @@
-# Python
+﻿# Raw and intermediate NetCDF datasets
+*.nc
+
+# Processed datasets
+UM/processed/*.npy
+UM/processed/daily/
+UM/processed/interpolated/
+
+# Python cache
 __pycache__/
 *.py[cod]
-*.pyo
+.ipynb_checkpoints/
 
-# Virtual environments
-venv/
-env/
+# Python environments
 RunoffENV/
+venv/
 .venv/
+env/
 
-# Environment variables and secrets
+# Temporary files and logs
+*.tmp
+*.log
+
+# Secrets
 .env
 .env.*
 
-# Jupyter
-.ipynb_checkpoints/
-
-# IDE
-.vscode/
-.idea/
-
-# Temporary files
-*.log
-*.tmp
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Data and model outputs
-data/
-outputs/
-results/
-*.tif
-*.tiff
-*.nc
+# Large model artifacts
 *.h5
 *.hdf5
-*.pkl
-*.joblib
