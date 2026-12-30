@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+RunoffENV/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data and model outputs
+data/
+outputs/
+results/
+*.tif
+*.tiff
+*.nc
+*.h5
+*.hdf5
+*.pkl
+*.joblib
